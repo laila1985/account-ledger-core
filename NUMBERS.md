@@ -18,7 +18,7 @@ Why 0.0004 and not 0.0002? 0.04% = 0.04/100 = 0.0004. Halving it (0.02%) halves
 every accrual. It is written as a decimal string, never computed as `0.04 / 100`,
 so it is exact - and 0.0004 is exactly representable as a decimal.
 
-## Currency precision
+## Currency precision +++++++
 
 - AED: 2 decimal places (`Currency.AED(2)`).
 - BHD: 3 decimal places (`Currency.BHD(3)`).
